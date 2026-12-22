@@ -102,7 +102,7 @@
     {
       "code": "1301401",
       "description": "SERVO ULTRA 10W - 210L BRL",
-      "qty": 10,
+      "qty": 5,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -134,6 +134,15 @@
       "uom": "BRL",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
+    },
+    {
+      "code": "1403401",
+      "description": "SERVO PRIDE 30 - 210L BRL",
+      "qty": 5,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "CFA-RANINAGAR (LUBE)",
+      "plantCode": "5608"
     },
     {
       "code": "1404183",
@@ -372,7 +381,7 @@
     {
       "code": "1404401",
       "description": "SERVO PRIDE 40 - 210L BRL",
-      "qty": 22,
+      "qty": 12,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
@@ -390,7 +399,7 @@
     {
       "code": "1516401",
       "description": "SERVO RR 606 MG PLUS(II) - 210 L BRL",
-      "qty": 81,
+      "qty": 61,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -435,7 +444,7 @@
     {
       "code": "214040234",
       "description": "SERVO FLEET 40-4 X 5 L",
-      "qty": 7,
+      "qty": 6,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -444,7 +453,7 @@
     {
       "code": "214040401",
       "description": "SERVO FLEET 40-210 L",
-      "qty": 12,
+      "qty": 10,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -453,7 +462,7 @@
     {
       "code": "228740152",
       "description": "SERVO MOTOCARE 4T-20 X 0.9 L",
-      "qty": 41,
+      "qty": 282,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "LBP - Kolkata",
@@ -517,7 +526,16 @@
       "code": "228740152",
       "description": "SERVO MOTOCARE 4T-20 X 0.9 L",
       "qty": 0,
-      "transitQty": 300,
+      "transitQty": 200,
+      "uom": "CAR",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
+      "code": "228740152",
+      "description": "SERVO MOTOCARE 4T-20 X 0.9 L",
+      "qty": 100,
+      "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -543,7 +561,7 @@
     {
       "code": "228740184",
       "description": "SERVO MOTOCARE 4T-20 X 1 L",
-      "qty": 364,
+      "qty": 339,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RANINAGAR (LUBE)",
@@ -615,16 +633,7 @@
     {
       "code": "237250213",
       "description": "SERVO KISANPOWER SPSO-4 X 3.5 L",
-      "qty": 28,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "237250213",
-      "description": "SERVO KISANPOWER SPSO-4 X 3.5 L",
-      "qty": 114,
+      "qty": 212,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "LBP - Budge Budge",
@@ -710,15 +719,6 @@
       "uom": "BRL",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
-    },
-    {
-      "code": "2485254",
-      "description": "MAHINDRA EM REAR AXLE OIL-18 L",
-      "qty": 5,
-      "transitQty": 0,
-      "uom": "BUC",
-      "plant": "CFA-RAJBANDH",
-      "plantCode": "5611"
     },
     {
       "code": "2488401",
@@ -975,7 +975,7 @@
     {
       "code": "2502184",
       "description": "SERVO GEAR HP 90-20X1L-HDPE",
-      "qty": 79,
+      "qty": 49,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -1200,20 +1200,11 @@
     {
       "code": "2502401",
       "description": "SERVO GEAR HP 90 - 210L BRL",
-      "qty": 7,
+      "qty": 6,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
-    },
-    {
-      "code": "2503184",
-      "description": "SERVO GEAR HP 140 - 20x1L - HDPE",
-      "qty": 107,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "LBP - Kolkata",
-      "plantCode": "2136"
     },
     {
       "code": "2503184",
@@ -1263,16 +1254,7 @@
     {
       "code": "2503184",
       "description": "SERVO GEAR HP 140 - 20x1L - HDPE",
-      "qty": 0,
-      "transitQty": 200,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "2503184",
-      "description": "SERVO GEAR HP 140 - 20x1L - HDPE",
-      "qty": 662,
+      "qty": 949,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -1335,7 +1317,7 @@
     {
       "code": "2503234",
       "description": "SERVO GEAR HP 140 - 4x5L - HDPE",
-      "qty": 160,
+      "qty": 120,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RAJBANDH",
@@ -1666,15 +1648,6 @@
       "plantCode": "5611"
     },
     {
-      "code": "2594184",
-      "description": "HYUNDAI SERVO GEAR OIL 70W-20 X 1 L",
-      "qty": 21,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
       "code": "2594401",
       "description": "HYUNDAI SERVO GEAR OIL 70W-210 L",
       "qty": 28,
@@ -1695,25 +1668,7 @@
     {
       "code": "2603401",
       "description": "SERVO GEAR SUPER 140-210L BRL",
-      "qty": 17,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Kolkata",
-      "plantCode": "2136"
-    },
-    {
-      "code": "2603401",
-      "description": "SERVO GEAR SUPER 140-210L BRL",
-      "qty": 9,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Kolkata",
-      "plantCode": "2136"
-    },
-    {
-      "code": "2603401",
-      "description": "SERVO GEAR SUPER 140-210L BRL",
-      "qty": 1,
+      "qty": 15,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -1727,6 +1682,15 @@
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
+    },
+    {
+      "code": "2603401",
+      "description": "SERVO GEAR SUPER 140-210L BRL",
+      "qty": 0,
+      "transitQty": 12,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
     },
     {
       "code": "2603401",
@@ -1758,16 +1722,7 @@
     {
       "code": "273640184",
       "description": "SERVO FLEET 15W-40-20 X 1 L",
-      "qty": 417,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "LBP - Kolkata",
-      "plantCode": "2136"
-    },
-    {
-      "code": "273640184",
-      "description": "SERVO FLEET 15W-40-20 X 1 L",
-      "qty": 1,
+      "qty": 100,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "LBP - Kolkata",
@@ -1804,7 +1759,7 @@
       "code": "273640184",
       "description": "SERVO FLEET 15W-40-20 X 1 L",
       "qty": 0,
-      "transitQty": 502,
+      "transitQty": 352,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -1831,6 +1786,15 @@
       "code": "273640184",
       "description": "SERVO FLEET 15W-40-20 X 1 L",
       "qty": 1,
+      "transitQty": 0,
+      "uom": "CAR",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
+      "code": "273640184",
+      "description": "SERVO FLEET 15W-40-20 X 1 L",
+      "qty": 150,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -1875,7 +1839,7 @@
     {
       "code": "273640234",
       "description": "SERVO FLEET 15W-40-4 X 5 L",
-      "qty": 15,
+      "qty": 295,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "LBP - Kolkata",
@@ -1918,6 +1882,15 @@
       "plantCode": "5611"
     },
     {
+      "code": "273640234",
+      "description": "SERVO FLEET 15W-40-4 X 5 L",
+      "qty": 150,
+      "transitQty": 0,
+      "uom": "CAR",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
       "code": "273640242",
       "description": "SERVO FLEET 15W-40-10 L",
       "qty": 50,
@@ -1938,7 +1911,7 @@
     {
       "code": "273640242",
       "description": "SERVO FLEET 15W-40-10 L",
-      "qty": 452,
+      "qty": 402,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA-RANINAGAR (LUBE)",
@@ -1992,7 +1965,7 @@
     {
       "code": "273640251",
       "description": "SERVO FLEET 15W-40-7.5 L",
-      "qty": 58,
+      "qty": 8,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA-RANINAGAR (LUBE)",
@@ -2154,7 +2127,7 @@
     {
       "code": "273640265",
       "description": "SERVO FLEET 15W-40-20 L",
-      "qty": 208,
+      "qty": 183,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA-RANINAGAR (LUBE)",
@@ -2253,7 +2226,7 @@
     {
       "code": "273700234",
       "description": "SERVO FLEET XL 15W-40-4 X 5 L",
-      "qty": 325,
+      "qty": 5,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "LBP - Budge Budge",
@@ -2352,15 +2325,6 @@
     {
       "code": "273700271",
       "description": "SERVO FLEET XL 15W-40-50 L",
-      "qty": 60,
-      "transitQty": 0,
-      "uom": "BUC",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "273700271",
-      "description": "SERVO FLEET XL 15W-40-50 L",
       "qty": 84,
       "transitQty": 0,
       "uom": "BUC",
@@ -2406,7 +2370,7 @@
     {
       "code": "274850174",
       "description": "SERVO FLEET 20W-40-40 X 1/2 L",
-      "qty": 254,
+      "qty": 149,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RAJBANDH",
@@ -2443,15 +2407,6 @@
       "code": "274850184",
       "description": "SERVO FLEET 20W-40-20 X 1 L",
       "qty": 200,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "CFA-MOURIGRAM",
-      "plantCode": "5610"
-    },
-    {
-      "code": "274850184",
-      "description": "SERVO FLEET 20W-40-20 X 1 L",
-      "qty": 5,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-MOURIGRAM",
@@ -2514,7 +2469,7 @@
     {
       "code": "274850225",
       "description": "SERVO FLEET 20W-40-20 X 1.2 L",
-      "qty": 127,
+      "qty": 115,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-MOURIGRAM",
@@ -2523,16 +2478,7 @@
     {
       "code": "274850225",
       "description": "SERVO FLEET 20W-40-20 X 1.2 L",
-      "qty": 0,
-      "transitQty": 24,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "274850225",
-      "description": "SERVO FLEET 20W-40-20 X 1.2 L",
-      "qty": 192,
+      "qty": 216,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -2613,7 +2559,7 @@
     {
       "code": "274850242",
       "description": "SERVO FLEET 20W-40-10 L",
-      "qty": 211,
+      "qty": 191,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA-RAJBANDH",
@@ -2731,15 +2677,6 @@
       "code": "274850265",
       "description": "SERVO FLEET 20W-40-20 L",
       "qty": 3,
-      "transitQty": 0,
-      "uom": "BUC",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "274850265",
-      "description": "SERVO FLEET 20W-40-20 L",
-      "qty": 5,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA CIP Kolkata",
@@ -4116,15 +4053,6 @@
     {
       "code": "2927152",
       "description": "SERVO HONDA JOSH-20 X 0.9 L",
-      "qty": 260,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "2927152",
-      "description": "SERVO HONDA JOSH-20 X 0.9 L",
       "qty": 3,
       "transitQty": 0,
       "uom": "CAR",
@@ -4193,15 +4121,6 @@
       "uom": "CAR",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
-    },
-    {
-      "code": "2927184",
-      "description": "SERVO HONDA JOSH-20 X 1 L",
-      "qty": 10,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "CFA-RAJBANDH",
-      "plantCode": "5611"
     },
     {
       "code": "2931184",
@@ -4465,6 +4384,15 @@
       "plantCode": "5608"
     },
     {
+      "code": "2941184",
+      "description": "SERVO OBM 2T OIL - 20 X 1 L HDPE",
+      "qty": 0,
+      "transitQty": 299,
+      "uom": "CAR",
+      "plant": "CFA-MOURIGRAM",
+      "plantCode": "5610"
+    },
+    {
       "code": "2941234",
       "description": "SERVO OBM 2T OIL - 4 X 5 L HDPE",
       "qty": 23,
@@ -4584,7 +4512,7 @@
     {
       "code": "2953401",
       "description": "HY.SERVO SYNTH PLUS 5W-30-210 L BRL",
-      "qty": 9,
+      "qty": 8,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-PORT BLAIR",
@@ -5457,15 +5385,6 @@
     {
       "code": "3006401",
       "description": "SERVOSYSTEM 68 - 210L BRL",
-      "qty": 102,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Kolkata",
-      "plantCode": "2136"
-    },
-    {
-      "code": "3006401",
-      "description": "SERVOSYSTEM 68 - 210L BRL",
       "qty": 0,
       "transitQty": 21,
       "uom": "BRL",
@@ -5493,11 +5412,20 @@
     {
       "code": "3006401",
       "description": "SERVOSYSTEM 68 - 210L BRL",
-      "qty": 13,
+      "qty": 10,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
+    },
+    {
+      "code": "3006401",
+      "description": "SERVOSYSTEM 68 - 210L BRL",
+      "qty": 5,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "CFA-RAJBANDH",
+      "plantCode": "5611"
     },
     {
       "code": "3006401",
@@ -5520,7 +5448,7 @@
     {
       "code": "3006403",
       "description": "SERVOSYSTEM 68-210 L HD",
-      "qty": 27,
+      "qty": 23,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -5574,7 +5502,7 @@
     {
       "code": "3017401",
       "description": "SERVOSYSTEM 320 - 210L BRL",
-      "qty": 103,
+      "qty": 83,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -5583,8 +5511,8 @@
     {
       "code": "3017401",
       "description": "SERVOSYSTEM 320 - 210L BRL",
-      "qty": 0,
-      "transitQty": 15,
+      "qty": 35,
+      "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
@@ -5635,13 +5563,13 @@
       "plantCode": "5610"
     },
     {
-      "code": "3018401",
-      "description": "SERVOSYSTEM 460 - 210L BRL",
-      "qty": 2,
+      "code": "3019401",
+      "description": "SERVOSYSTEM 150 - 210L BRL",
+      "qty": 133,
       "transitQty": 0,
       "uom": "BRL",
-      "plant": "CFA-RAJBANDH",
-      "plantCode": "5611"
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
     },
     {
       "code": "3019401",
@@ -5656,6 +5584,15 @@
       "code": "3020401",
       "description": "SERVOSYSTEM 220 - 210L BRL",
       "qty": 40,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "3020401",
+      "description": "SERVOSYSTEM 220 - 210L BRL",
+      "qty": 130,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -5745,7 +5682,7 @@
     {
       "code": "3023403",
       "description": "SERVOHYDRAULIC OIL 68-210 L HD",
-      "qty": 27,
+      "qty": 22,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -5781,7 +5718,7 @@
     {
       "code": "3040265",
       "description": "SERVOHYDRASHAKTI 68-20 L",
-      "qty": 222,
+      "qty": 22,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Budge Budge",
@@ -5898,7 +5835,7 @@
     {
       "code": "3040288",
       "description": "SERVOHYDRASHAKTI 68-26 L",
-      "qty": 953,
+      "qty": 1453,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Kolkata",
@@ -5925,7 +5862,7 @@
     {
       "code": "3040288",
       "description": "SERVOHYDRASHAKTI 68-26 L",
-      "qty": 248,
+      "qty": 88,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Budge Budge",
@@ -5934,7 +5871,7 @@
     {
       "code": "3040288",
       "description": "SERVOHYDRASHAKTI 68-26 L",
-      "qty": 281,
+      "qty": 127,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Budge Budge",
@@ -5943,7 +5880,7 @@
     {
       "code": "3040288",
       "description": "SERVOHYDRASHAKTI 68-26 L",
-      "qty": 816,
+      "qty": 116,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Budge Budge",
@@ -5953,6 +5890,24 @@
       "code": "3040288",
       "description": "SERVOHYDRASHAKTI 68-26 L",
       "qty": 564,
+      "transitQty": 0,
+      "uom": "BUC",
+      "plant": "LBP - Budge Budge",
+      "plantCode": "2138"
+    },
+    {
+      "code": "3040288",
+      "description": "SERVOHYDRASHAKTI 68-26 L",
+      "qty": 327,
+      "transitQty": 0,
+      "uom": "BUC",
+      "plant": "LBP - Budge Budge",
+      "plantCode": "2138"
+    },
+    {
+      "code": "3040288",
+      "description": "SERVOHYDRASHAKTI 68-26 L",
+      "qty": 128,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Budge Budge",
@@ -5971,7 +5926,7 @@
       "code": "3040288",
       "description": "SERVOHYDRASHAKTI 68-26 L",
       "qty": 0,
-      "transitQty": 610,
+      "transitQty": 1182,
       "uom": "BUC",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -6015,7 +5970,7 @@
     {
       "code": "3040288",
       "description": "SERVOHYDRASHAKTI 68-26 L",
-      "qty": 137,
+      "qty": 117,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA CIP Kolkata",
@@ -6105,7 +6060,7 @@
     {
       "code": "3060265",
       "description": "MAHINDRA EM HYDRAULIC OIL-20 L",
-      "qty": 20,
+      "qty": 10,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA-RAJBANDH",
@@ -6168,7 +6123,7 @@
     {
       "code": "3081401",
       "description": "SERVOSYSTEM HLP 32 - 210L BRL",
-      "qty": 81,
+      "qty": 46,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -6184,9 +6139,18 @@
       "plantCode": "5608"
     },
     {
+      "code": "3081401",
+      "description": "SERVOSYSTEM HLP 32 - 210L BRL",
+      "qty": 8,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "CFA-RAJBANDH",
+      "plantCode": "5611"
+    },
+    {
       "code": "3082401",
       "description": "SERVOSYSTEM HLP 46 - 210L BRL",
-      "qty": 16,
+      "qty": 94,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -6231,16 +6195,7 @@
     {
       "code": "3082401",
       "description": "SERVOSYSTEM HLP 46 - 210L BRL",
-      "qty": 15,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "CFA-RAJBANDH",
-      "plantCode": "5611"
-    },
-    {
-      "code": "3082401",
-      "description": "SERVOSYSTEM HLP 46 - 210L BRL",
-      "qty": 4,
+      "qty": 1,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -6328,18 +6283,18 @@
       "plantCode": "5611"
     },
     {
-      "code": "3084401",
-      "description": "SERVOSYSTEM HLP 68 - 210L BRL",
-      "qty": 5,
+      "code": "3094401",
+      "description": "SERVOSYSTEM XLP 46-210 L BRL",
+      "qty": 2,
       "transitQty": 0,
       "uom": "BRL",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
     },
     {
       "code": "3094401",
       "description": "SERVOSYSTEM XLP 46-210 L BRL",
-      "qty": 2,
+      "qty": 52,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -6447,25 +6402,7 @@
     {
       "code": "3121401",
       "description": "SERVOPRIME 46 - 210L BRL",
-      "qty": 3,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Kolkata",
-      "plantCode": "2136"
-    },
-    {
-      "code": "3121401",
-      "description": "SERVOPRIME 46 - 210L BRL",
-      "qty": 31,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Kolkata",
-      "plantCode": "2136"
-    },
-    {
-      "code": "3121401",
-      "description": "SERVOPRIME 46 - 210L BRL",
-      "qty": 1,
+      "qty": 6,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -6501,8 +6438,8 @@
     {
       "code": "3121401",
       "description": "SERVOPRIME 46 - 210L BRL",
-      "qty": 0,
-      "transitQty": 30,
+      "qty": 18,
+      "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
@@ -6519,7 +6456,7 @@
     {
       "code": "3121401",
       "description": "SERVOPRIME 46 - 210L BRL",
-      "qty": 6,
+      "qty": 1,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -6681,11 +6618,20 @@
     {
       "code": "3205401",
       "description": "SERVOLINE 150 - 210L BRL",
-      "qty": 14,
+      "qty": 10,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
       "plantCode": "2136"
+    },
+    {
+      "code": "3205401",
+      "description": "SERVOLINE 150 - 210L BRL",
+      "qty": 0,
+      "transitQty": 4,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
     },
     {
       "code": "3205401",
@@ -6780,6 +6726,15 @@
     {
       "code": "3245401",
       "description": "SERVOLOOM J150 - 210L BRL",
+      "qty": 153,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "3245401",
+      "description": "SERVOLOOM J150 - 210L BRL",
       "qty": 3,
       "transitQty": 0,
       "uom": "BRL",
@@ -6807,7 +6762,7 @@
     {
       "code": "3246401",
       "description": "SERVOLOOM J220 - 210L BRL",
-      "qty": 110,
+      "qty": 107,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-MOURIGRAM",
@@ -6857,6 +6812,15 @@
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
+    },
+    {
+      "code": "3304401",
+      "description": "SERVOWAY 220 - 210L BRL",
+      "qty": 26,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
     },
     {
       "code": "3401401",
@@ -7140,15 +7104,6 @@
     {
       "code": "3612401",
       "description": "SERVOMESH SP 150 - 210L BRL",
-      "qty": 10,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Kolkata",
-      "plantCode": "2136"
-    },
-    {
-      "code": "3612401",
-      "description": "SERVOMESH SP 150 - 210L BRL",
       "qty": 37,
       "transitQty": 0,
       "uom": "BRL",
@@ -7210,9 +7165,18 @@
       "plantCode": "5770"
     },
     {
+      "code": "3614265",
+      "description": "SERVOMESH SP 320-20 L",
+      "qty": 0,
+      "transitQty": 13,
+      "uom": "BUC",
+      "plant": "CFA-MOURIGRAM",
+      "plantCode": "5610"
+    },
+    {
       "code": "3614401",
       "description": "SERVOMESH SP 320 - 210L BRL",
-      "qty": 38,
+      "qty": 33,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -7222,7 +7186,7 @@
       "code": "3614401",
       "description": "SERVOMESH SP 320 - 210L BRL",
       "qty": 0,
-      "transitQty": 86,
+      "transitQty": 20,
       "uom": "BRL",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
@@ -7230,16 +7194,16 @@
     {
       "code": "3614401",
       "description": "SERVOMESH SP 320 - 210L BRL",
-      "qty": 0,
-      "transitQty": 10,
+      "qty": 77,
+      "transitQty": 0,
       "uom": "BRL",
-      "plant": "CFA-RAJBANDH",
-      "plantCode": "5611"
+      "plant": "CFA-MOURIGRAM",
+      "plantCode": "5610"
     },
     {
       "code": "3614401",
       "description": "SERVOMESH SP 320 - 210L BRL",
-      "qty": 70,
+      "qty": 21,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -7248,16 +7212,7 @@
     {
       "code": "3614401",
       "description": "SERVOMESH SP 320 - 210L BRL",
-      "qty": 16,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "3614401",
-      "description": "SERVOMESH SP 320 - 210L BRL",
-      "qty": 11,
+      "qty": 1,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
@@ -7462,6 +7417,15 @@
       "plantCode": "5610"
     },
     {
+      "code": "3620401",
+      "description": "SERVOMESH SP 1000 - 210L BRL",
+      "qty": 0,
+      "transitQty": 4,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
       "code": "3621401",
       "description": "SERVOMESH XP 220-210 L BRL",
       "qty": 9,
@@ -7536,7 +7500,7 @@
     {
       "code": "3623401",
       "description": "SERVOMESH XP 460-210 L BRL",
-      "qty": 111,
+      "qty": 58,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -7662,7 +7626,7 @@
     {
       "code": "3712401",
       "description": "SERVO ULTRA KB 10  - 210L BRL",
-      "qty": 17,
+      "qty": 6,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -7680,7 +7644,7 @@
     {
       "code": "3713401",
       "description": "SERVO ULTRA KB 30 - 210L BRL",
-      "qty": 11,
+      "qty": 6,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RANINAGAR (LUBE)",
@@ -7752,6 +7716,15 @@
     {
       "code": "3805401",
       "description": "SERVONEUM 100 - 210L BRL",
+      "qty": 29,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "3805401",
+      "description": "SERVONEUM 100 - 210L BRL",
       "qty": 7,
       "transitQty": 0,
       "uom": "BRL",
@@ -7779,7 +7752,7 @@
     {
       "code": "3908401",
       "description": "SERVOFRIZ 68 - 210L BRL",
-      "qty": 25,
+      "qty": 10,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-MOURIGRAM",
@@ -7968,6 +7941,15 @@
     {
       "code": "4202451",
       "description": "SERVOCOAT 120 - 182KG DRM",
+      "qty": 0,
+      "transitQty": 30,
+      "uom": "DRM",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
+      "code": "4202451",
+      "description": "SERVOCOAT 120 - 182KG DRM",
       "qty": 40,
       "transitQty": 0,
       "uom": "DRM",
@@ -7995,7 +7977,7 @@
     {
       "code": "4203451",
       "description": "SERVOCOAT 140 - 182KG DRM",
-      "qty": 50,
+      "qty": 4,
       "transitQty": 0,
       "uom": "DRM",
       "plant": "LBP - Kolkata",
@@ -8014,6 +7996,15 @@
       "code": "4203451",
       "description": "SERVOCOAT 140 - 182KG DRM",
       "qty": 31,
+      "transitQty": 0,
+      "uom": "DRM",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "4203451",
+      "description": "SERVOCOAT 140 - 182KG DRM",
+      "qty": 21,
       "transitQty": 0,
       "uom": "DRM",
       "plant": "LBP - Kolkata",
@@ -8337,8 +8328,8 @@
     {
       "code": "428860156",
       "description": "SERVO ZOOM SCOOTER 10W-30-20 X 0.8 L",
-      "qty": 0,
-      "transitQty": 800,
+      "qty": 525,
+      "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -8436,7 +8427,7 @@
     {
       "code": "429000175",
       "description": "SERVO ZOOM 2T SUPREME-20 X 1/2 L",
-      "qty": 242,
+      "qty": 142,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -8607,7 +8598,7 @@
     {
       "code": "429240229",
       "description": "SERVO ZOOM 4T-20 X 1 L PROMO",
-      "qty": 38,
+      "qty": 18,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-MOURIGRAM",
@@ -8625,16 +8616,7 @@
     {
       "code": "429240229",
       "description": "SERVO ZOOM 4T-20 X 1 L PROMO",
-      "qty": 0,
-      "transitQty": 308,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "429240229",
-      "description": "SERVO ZOOM 4T-20 X 1 L PROMO",
-      "qty": 4,
+      "qty": 312,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -8752,7 +8734,7 @@
       "code": "429360229",
       "description": "SERVO ZOOM 4T 10W-30-20 X 1 L PROMO",
       "qty": 0,
-      "transitQty": 100,
+      "transitQty": 300,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -9741,7 +9723,7 @@
     {
       "code": "473750240",
       "description": "SERVO PRIDE XL PLUS 15W-40.-4X5 L PROMO",
-      "qty": 54,
+      "qty": 20,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "LBP - Kolkata",
@@ -9759,8 +9741,8 @@
     {
       "code": "473750240",
       "description": "SERVO PRIDE XL PLUS 15W-40.-4X5 L PROMO",
-      "qty": 0,
-      "transitQty": 279,
+      "qty": 1,
+      "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -9768,7 +9750,7 @@
     {
       "code": "473750240",
       "description": "SERVO PRIDE XL PLUS 15W-40.-4X5 L PROMO",
-      "qty": 1,
+      "qty": 185,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -9782,6 +9764,15 @@
       "uom": "BUC",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
+    },
+    {
+      "code": "473750241",
+      "description": "SERVO PRIDE XL PLUS 15W-40.-10 L PROMO",
+      "qty": 0,
+      "transitQty": 900,
+      "uom": "BUC",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
     },
     {
       "code": "473750253",
@@ -9809,24 +9800,6 @@
       "uom": "BUC",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
-    },
-    {
-      "code": "473750253",
-      "description": "SERVO PRIDE XL PLUS 15W-40.-15 L PROMO",
-      "qty": 109,
-      "transitQty": 0,
-      "uom": "BUC",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "473750253",
-      "description": "SERVO PRIDE XL PLUS 15W-40.-15 L PROMO",
-      "qty": 105,
-      "transitQty": 0,
-      "uom": "BUC",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
     },
     {
       "code": "473750256",
@@ -9867,7 +9840,7 @@
     {
       "code": "473750271",
       "description": "SERVO PRIDE XL PLUS 15W-40.-50 L",
-      "qty": 80,
+      "qty": 1,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Budge Budge",
@@ -9894,7 +9867,25 @@
     {
       "code": "473750401",
       "description": "SERVO PRIDE XL PLUS 15W-40.-210 L",
-      "qty": 75,
+      "qty": 37,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "473750401",
+      "description": "SERVO PRIDE XL PLUS 15W-40.-210 L",
+      "qty": 48,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "473750401",
+      "description": "SERVO PRIDE XL PLUS 15W-40.-210 L",
+      "qty": 35,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Budge Budge",
@@ -9903,7 +9894,16 @@
     {
       "code": "473750401",
       "description": "SERVO PRIDE XL PLUS 15W-40.-210 L",
-      "qty": 75,
+      "qty": 42,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Budge Budge",
+      "plantCode": "2138"
+    },
+    {
+      "code": "473750401",
+      "description": "SERVO PRIDE XL PLUS 15W-40.-210 L",
+      "qty": 9,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-PORT BLAIR",
@@ -9931,6 +9931,15 @@
       "code": "474300111",
       "description": "SERVO FUTURA 5W-30-4X3.5 L PROMO",
       "qty": 5,
+      "transitQty": 0,
+      "uom": "CAR",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "474300111",
+      "description": "SERVO FUTURA 5W-30-4X3.5 L PROMO",
+      "qty": 566,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "LBP - Kolkata",
@@ -10038,7 +10047,7 @@
     {
       "code": "474300184",
       "description": "SERVO FUTURA 5W-30-20 X 1 L",
-      "qty": 358,
+      "qty": 278,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -10074,7 +10083,7 @@
     {
       "code": "474300297",
       "description": "SERVO FUTURA 5W-30-7 L PROMO",
-      "qty": 3667,
+      "qty": 418,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Kolkata",
@@ -10156,7 +10165,7 @@
       "code": "475770184",
       "description": "SERVO PRIDE 15W-40-20 X 1 L",
       "qty": 0,
-      "transitQty": 250,
+      "transitQty": 500,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -10272,7 +10281,7 @@
     {
       "code": "475770241",
       "description": "SERVO PRIDE 15W-40-10 L PROMO",
-      "qty": 115,
+      "qty": 65,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA CIP Kolkata",
@@ -10313,15 +10322,6 @@
       "uom": "BUC",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
-    },
-    {
-      "code": "475770250",
-      "description": "SERVO PRIDE 15W-40-7.5 L PROMO",
-      "qty": 189,
-      "transitQty": 0,
-      "uom": "BUC",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
     },
     {
       "code": "475770253",
@@ -10479,6 +10479,15 @@
     {
       "code": "475920184",
       "description": "SERVO PRIDE 20W-40-20 X 1 L",
+      "qty": 0,
+      "transitQty": 102,
+      "uom": "CAR",
+      "plant": "CFA-MOURIGRAM",
+      "plantCode": "5610"
+    },
+    {
+      "code": "475920184",
+      "description": "SERVO PRIDE 20W-40-20 X 1 L",
       "qty": 51,
       "transitQty": 0,
       "uom": "CAR",
@@ -10488,7 +10497,7 @@
     {
       "code": "475920184",
       "description": "SERVO PRIDE 20W-40-20 X 1 L",
-      "qty": 189,
+      "qty": 169,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RAJBANDH",
@@ -10569,16 +10578,7 @@
     {
       "code": "475920240",
       "description": "SERVO PRIDE 20W-40-4 X 5 L PROMO",
-      "qty": 0,
-      "transitQty": 159,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "475920240",
-      "description": "SERVO PRIDE 20W-40-4 X 5 L PROMO",
-      "qty": 905,
+      "qty": 956,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -10747,6 +10747,15 @@
       "plantCode": "5611"
     },
     {
+      "code": "475920271",
+      "description": "SERVO PRIDE 20W-40-50 L",
+      "qty": 0,
+      "transitQty": 20,
+      "uom": "BUC",
+      "plant": "CFA-MOURIGRAM",
+      "plantCode": "5610"
+    },
+    {
       "code": "475920401",
       "description": "SERVO PRIDE 20W-40-210 L",
       "qty": 14,
@@ -10767,6 +10776,15 @@
     {
       "code": "475920401",
       "description": "SERVO PRIDE 20W-40-210 L",
+      "qty": 0,
+      "transitQty": 28,
+      "uom": "BRL",
+      "plant": "CFA-MOURIGRAM",
+      "plantCode": "5610"
+    },
+    {
+      "code": "475920401",
+      "description": "SERVO PRIDE 20W-40-210 L",
       "qty": 6,
       "transitQty": 0,
       "uom": "BRL",
@@ -10776,8 +10794,8 @@
     {
       "code": "476170401",
       "description": "SERVO PRIDE GEO 15W-40-210 L",
-      "qty": 0,
-      "transitQty": 10,
+      "qty": 10,
+      "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -10866,7 +10884,7 @@
     {
       "code": "4778401",
       "description": "SERVOCRESS 68 - 210 L BRL",
-      "qty": 2,
+      "qty": 1,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -10938,7 +10956,7 @@
     {
       "code": "4803401",
       "description": "SERVOTHERM SPECIAL-210L BRL",
-      "qty": 132,
+      "qty": 90,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -11017,6 +11035,24 @@
       "plantCode": "2136"
     },
     {
+      "code": "4811401",
+      "description": "SERVOTHERM S SPECIAL-210 L BRL",
+      "qty": 24,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "4811401",
+      "description": "SERVOTHERM S SPECIAL-210 L BRL",
+      "qty": 25,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
       "code": "482340184",
       "description": "SERVO PRIDE TC 15W-40-20 X 1 L",
       "qty": 165,
@@ -11038,6 +11074,15 @@
       "code": "482340241",
       "description": "SERVO PRIDE TC 15W-40-10 L PROMO",
       "qty": 3,
+      "transitQty": 0,
+      "uom": "BUC",
+      "plant": "LBP - Budge Budge",
+      "plantCode": "2138"
+    },
+    {
+      "code": "482340241",
+      "description": "SERVO PRIDE TC 15W-40-10 L PROMO",
+      "qty": 15,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Budge Budge",
@@ -11100,25 +11145,7 @@
     {
       "code": "482340250",
       "description": "SERVO PRIDE TC 15W-40-7.5 L PROMO",
-      "qty": 200,
-      "transitQty": 0,
-      "uom": "BUC",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "482340250",
-      "description": "SERVO PRIDE TC 15W-40-7.5 L PROMO",
-      "qty": 206,
-      "transitQty": 0,
-      "uom": "BUC",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "482340250",
-      "description": "SERVO PRIDE TC 15W-40-7.5 L PROMO",
-      "qty": 910,
+      "qty": 353,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "LBP - Budge Budge",
@@ -11226,6 +11253,15 @@
     {
       "code": "482340269",
       "description": "SERVO PRIDE TC 15W-40-20 L PROMO",
+      "qty": 437,
+      "transitQty": 0,
+      "uom": "BUC",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "482340269",
+      "description": "SERVO PRIDE TC 15W-40-20 L PROMO",
       "qty": 180,
       "transitQty": 0,
       "uom": "BUC",
@@ -11258,6 +11294,24 @@
       "uom": "BUC",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
+    },
+    {
+      "code": "482340269",
+      "description": "SERVO PRIDE TC 15W-40-20 L PROMO",
+      "qty": 0,
+      "transitQty": 483,
+      "uom": "BUC",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
+      "code": "482340269",
+      "description": "SERVO PRIDE TC 15W-40-20 L PROMO",
+      "qty": 200,
+      "transitQty": 0,
+      "uom": "BUC",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
     },
     {
       "code": "482340269",
@@ -11397,7 +11451,7 @@
     {
       "code": "4906184",
       "description": "SERVO TRANSFLUID A-20X1L-HDPE",
-      "qty": 20,
+      "qty": 10,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RANINAGAR (LUBE)",
@@ -11470,7 +11524,7 @@
       "code": "4906184",
       "description": "SERVO TRANSFLUID A-20X1L-HDPE",
       "qty": 0,
-      "transitQty": 564,
+      "transitQty": 264,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -11532,7 +11586,7 @@
     {
       "code": "4906184",
       "description": "SERVO TRANSFLUID A-20X1L-HDPE",
-      "qty": 320,
+      "qty": 620,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -11658,15 +11712,6 @@
     {
       "code": "4906234",
       "description": "SERVO TRANSFLUID A-4X5L-HDPE",
-      "qty": 0,
-      "transitQty": 78,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "4906234",
-      "description": "SERVO TRANSFLUID A-4X5L-HDPE",
       "qty": 312,
       "transitQty": 0,
       "uom": "CAR",
@@ -11677,6 +11722,15 @@
       "code": "4906234",
       "description": "SERVO TRANSFLUID A-4X5L-HDPE",
       "qty": 394,
+      "transitQty": 0,
+      "uom": "CAR",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
+      "code": "4906234",
+      "description": "SERVO TRANSFLUID A-4X5L-HDPE",
+      "qty": 48,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -11757,6 +11811,15 @@
     {
       "code": "4906401",
       "description": "SERVO TRANSFLUID A - 210L BRL",
+      "qty": 77,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "4906401",
+      "description": "SERVO TRANSFLUID A - 210L BRL",
       "qty": 2,
       "transitQty": 0,
       "uom": "BRL",
@@ -11802,16 +11865,7 @@
     {
       "code": "4924401",
       "description": "SERVO TRANSMISSION C4 SAE 10W-210L BRL",
-      "qty": 26,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Kolkata",
-      "plantCode": "2136"
-    },
-    {
-      "code": "4924401",
-      "description": "SERVO TRANSMISSION C4 SAE 10W-210L BRL",
-      "qty": 29,
+      "qty": 12,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -11964,11 +12018,29 @@
     {
       "code": "4929242",
       "description": "MAHINDRA EM TRNSMISON OIL-10 L",
-      "qty": 200,
+      "qty": 0,
+      "transitQty": 10,
+      "uom": "BUC",
+      "plant": "CFA-RANINAGAR (LUBE)",
+      "plantCode": "5608"
+    },
+    {
+      "code": "4929242",
+      "description": "MAHINDRA EM TRNSMISON OIL-10 L",
+      "qty": 190,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
+    },
+    {
+      "code": "4929256",
+      "description": "MAHINDRA EM TRNSMISON OIL-15 L",
+      "qty": 0,
+      "transitQty": 10,
+      "uom": "BUC",
+      "plant": "CFA-RANINAGAR (LUBE)",
+      "plantCode": "5608"
     },
     {
       "code": "4929256",
@@ -11991,7 +12063,7 @@
     {
       "code": "4929256",
       "description": "MAHINDRA EM TRNSMISON OIL-15 L",
-      "qty": 239,
+      "qty": 229,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA CIP Kolkata",
@@ -12001,6 +12073,15 @@
       "code": "4937401",
       "description": "SERVO TRANSMISSION TO4 SAE 30-210 L",
       "qty": 2,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "4937401",
+      "description": "SERVO TRANSMISSION TO4 SAE 30-210 L",
+      "qty": 80,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -12207,11 +12288,20 @@
     {
       "code": "5003401",
       "description": "SERVOSTEEL 381-210L BRL",
-      "qty": 49,
+      "qty": 1,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
       "plantCode": "2136"
+    },
+    {
+      "code": "5003401",
+      "description": "SERVOSTEEL 381-210L BRL",
+      "qty": 0,
+      "transitQty": 48,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
     },
     {
       "code": "5003401",
@@ -12433,7 +12523,16 @@
       "code": "5824401",
       "description": "SERVO MARINE 1040-210L BRL",
       "qty": 0,
-      "transitQty": 55,
+      "transitQty": 48,
+      "uom": "BRL",
+      "plant": "CFA-PORT BLAIR",
+      "plantCode": "5607"
+    },
+    {
+      "code": "5824401",
+      "description": "SERVO MARINE 1040-210L BRL",
+      "qty": 7,
+      "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-PORT BLAIR",
       "plantCode": "5607"
@@ -12666,6 +12765,15 @@
     {
       "code": "5923401",
       "description": "SERVO MARINE HYD 46-210L BRL",
+      "qty": 52,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
+    },
+    {
+      "code": "5923401",
+      "description": "SERVO MARINE HYD 46-210L BRL",
       "qty": 2,
       "transitQty": 0,
       "uom": "BRL",
@@ -12783,7 +12891,7 @@
     {
       "code": "621230229",
       "description": "SERVO HYPERSPORT 4T 10W30-20 X 1 L PROMO",
-      "qty": 57,
+      "qty": 52,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RAJBANDH",
@@ -12792,7 +12900,7 @@
     {
       "code": "621230229",
       "description": "SERVO HYPERSPORT 4T 10W30-20 X 1 L PROMO",
-      "qty": 274,
+      "qty": 244,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -12882,15 +12990,6 @@
     {
       "code": "621440229",
       "description": "SERVO HYPERSPORT 4T-20 X 1 L PROMO",
-      "qty": 5,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "CFA-RAJBANDH",
-      "plantCode": "5611"
-    },
-    {
-      "code": "621440229",
-      "description": "SERVO HYPERSPORT 4T-20 X 1 L PROMO",
       "qty": 40,
       "transitQty": 0,
       "uom": "CAR",
@@ -12936,7 +13035,7 @@
     {
       "code": "621440230",
       "description": "SERVO HYPERSPORT 4T-20 X 0.9 L PROMO",
-      "qty": 35,
+      "qty": 30,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RAJBANDH",
@@ -13159,6 +13258,24 @@
       "plantCode": "5770"
     },
     {
+      "code": "651130401",
+      "description": "SERVO HYPERDRIVE 5W-30-210 L",
+      "qty": 0,
+      "transitQty": 30,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
+      "code": "652010111",
+      "description": "SERVO HYPERDRIVE 0W-16-4X3.5 L PROMO",
+      "qty": 0,
+      "transitQty": 394,
+      "uom": "CAR",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
       "code": "652010401",
       "description": "SERVO HYPERDRIVE 0W-16-210 L",
       "qty": 14,
@@ -13166,6 +13283,15 @@
       "uom": "BRL",
       "plant": "CFA-RANINAGAR (LUBE)",
       "plantCode": "5608"
+    },
+    {
+      "code": "652010401",
+      "description": "SERVO HYPERDRIVE 0W-16-210 L",
+      "qty": 0,
+      "transitQty": 120,
+      "uom": "BRL",
+      "plant": "CFA-MOURIGRAM",
+      "plantCode": "5610"
     },
     {
       "code": "652010401",
@@ -13179,7 +13305,7 @@
     {
       "code": "652010401",
       "description": "SERVO HYPERDRIVE 0W-16-210 L",
-      "qty": 20,
+      "qty": 8,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -13296,7 +13422,7 @@
     {
       "code": "671340250",
       "description": "SERVO HYPERTORQ 15W-40-7.5 L PROMO",
-      "qty": 1500,
+      "qty": 500,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA CIP Kolkata",
@@ -13386,7 +13512,7 @@
     {
       "code": "671340401",
       "description": "SERVO HYPERTORQ 15W-40-210 L",
-      "qty": 6,
+      "qty": 1,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
@@ -13449,8 +13575,17 @@
     {
       "code": "6783401",
       "description": "OIL OMD 113 ISSUE 4 - 210L BRL",
-      "qty": 0,
-      "transitQty": 263,
+      "qty": 188,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "CFA-PORT BLAIR",
+      "plantCode": "5607"
+    },
+    {
+      "code": "6783401",
+      "description": "OIL OMD 113 ISSUE 4 - 210L BRL",
+      "qty": 75,
+      "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-PORT BLAIR",
       "plantCode": "5607"
@@ -13494,8 +13629,8 @@
     {
       "code": "6791401",
       "description": "SERVOSTERN NDH-210L BRL",
-      "qty": 0,
-      "transitQty": 30,
+      "qty": 30,
+      "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-PORT BLAIR",
       "plantCode": "5607"
@@ -13503,7 +13638,7 @@
     {
       "code": "681230401",
       "description": "SERVO HYPERTORQ NXT 10W-30-210 L",
-      "qty": 9,
+      "qty": 4,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
@@ -13665,7 +13800,7 @@
     {
       "code": "7079213",
       "description": "ECSTAR PETROL 0W-16 FE-4 X 3.5 L",
-      "qty": 30,
+      "qty": 5,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RAJBANDH",
@@ -13683,6 +13818,15 @@
     {
       "code": "7079401",
       "description": "ECSTAR PETROL 0W-16 FE-210 L",
+      "qty": 0,
+      "transitQty": 25,
+      "uom": "BRL",
+      "plant": "CFA-RANINAGAR (LUBE)",
+      "plantCode": "5608"
+    },
+    {
+      "code": "7079401",
+      "description": "ECSTAR PETROL 0W-16 FE-210 L",
       "qty": 17,
       "transitQty": 0,
       "uom": "BRL",
@@ -13692,7 +13836,16 @@
     {
       "code": "7079401",
       "description": "ECSTAR PETROL 0W-16 FE-210 L",
-      "qty": 63,
+      "qty": 0,
+      "transitQty": 35,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
+      "code": "7079401",
+      "description": "ECSTAR PETROL 0W-16 FE-210 L",
+      "qty": 24,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
@@ -13715,6 +13868,15 @@
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
+    },
+    {
+      "code": "7202401",
+      "description": "SERVO SUPERIOR EO 0W30 ACEA C2-210 L",
+      "qty": 0,
+      "transitQty": 6,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
     },
     {
       "code": "7202401",
@@ -13746,7 +13908,7 @@
     {
       "code": "7205222",
       "description": "HYUNDAI SERVO SUPERIOR 0W30-4 X 4 L",
-      "qty": 510,
+      "qty": 460,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -13798,6 +13960,15 @@
       "plantCode": "5610"
     },
     {
+      "code": "7205401",
+      "description": "HYUNDAI SERVO SUPERIOR 0W30-210 L",
+      "qty": 0,
+      "transitQty": 34,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
       "code": "7206401",
       "description": "SERVO SUPERIOR EO 0W20 ACEA C5-210 L",
       "qty": 2,
@@ -13827,8 +13998,8 @@
     {
       "code": "7206401",
       "description": "SERVO SUPERIOR EO 0W20 ACEA C5-210 L",
-      "qty": 0,
-      "transitQty": 25,
+      "qty": 22,
+      "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -13890,8 +14061,8 @@
     {
       "code": "7207401",
       "description": "SERVO SUPERIOR EO 5W30 ACEA A5/B5-210 L",
-      "qty": 0,
-      "transitQty": 15,
+      "qty": 15,
+      "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -13990,7 +14161,7 @@
       "code": "7208401",
       "description": "SERVO SUPERIOR EO 0W20 SN PLUS-210 L",
       "qty": 0,
-      "transitQty": 16,
+      "transitQty": 40,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -14008,6 +14179,15 @@
       "code": "7208401",
       "description": "SERVO SUPERIOR EO 0W20 SN PLUS-210 L",
       "qty": 1,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
+      "code": "7208401",
+      "description": "SERVO SUPERIOR EO 0W20 SN PLUS-210 L",
+      "qty": 9,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
@@ -14109,6 +14289,15 @@
       "qty": 1,
       "transitQty": 0,
       "uom": "BRL",
+      "plant": "CFA-PORT BLAIR",
+      "plantCode": "5607"
+    },
+    {
+      "code": "7209401",
+      "description": "HY SERVO SYNTH 0W-30 SP/C3-210 L",
+      "qty": 1,
+      "transitQty": 0,
+      "uom": "BRL",
       "plant": "CFA-RANINAGAR (LUBE)",
       "plantCode": "5608"
     },
@@ -14143,15 +14332,6 @@
       "code": "7209401",
       "description": "HY SERVO SYNTH 0W-30 SP/C3-210 L",
       "qty": 10,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "7209401",
-      "description": "HY SERVO SYNTH 0W-30 SP/C3-210 L",
-      "qty": 5,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
@@ -14385,7 +14565,7 @@
     {
       "code": "7264401",
       "description": "SERVO MG HECTOR PETROL ENGINE OIL-210 L",
-      "qty": 7,
+      "qty": 1,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
@@ -14412,7 +14592,7 @@
     {
       "code": "7265234",
       "description": "SERVO MG GLOSTER DIESEL EO-4 X 5 L",
-      "qty": 61,
+      "qty": 11,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -14430,7 +14610,7 @@
     {
       "code": "7265401",
       "description": "SERVO MG GLOSTER DIESEL ENGINE OIL-210 L",
-      "qty": 10,
+      "qty": 5,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
@@ -14554,13 +14734,13 @@
       "plantCode": "2136"
     },
     {
-      "code": "729680213",
-      "description": "HYUNDAI SERVO ENGINE OIL 5W-30-4 X 3.5 L",
-      "qty": 91,
+      "code": "729810265",
+      "description": "JCB HVI HYDRAULIC OIL-20 L",
+      "qty": 321,
       "transitQty": 0,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
+      "uom": "BUC",
+      "plant": "LBP - Budge Budge",
+      "plantCode": "2138"
     },
     {
       "code": "729810271",
@@ -14745,52 +14925,7 @@
     {
       "code": "7403401",
       "description": "SERVOELECTRA - 210L BRL",
-      "qty": 271,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "7403401",
-      "description": "SERVOELECTRA - 210L BRL",
-      "qty": 6,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "7403401",
-      "description": "SERVOELECTRA - 210L BRL",
-      "qty": 19,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "7403401",
-      "description": "SERVOELECTRA - 210L BRL",
-      "qty": 27,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "7403401",
-      "description": "SERVOELECTRA - 210L BRL",
-      "qty": 26,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "7403401",
-      "description": "SERVOELECTRA - 210L BRL",
-      "qty": 284,
+      "qty": 503,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Budge Budge",
@@ -14817,15 +14952,6 @@
     {
       "code": "7403401",
       "description": "SERVOELECTRA - 210L BRL",
-      "qty": 50,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "LBP - Budge Budge",
-      "plantCode": "2138"
-    },
-    {
-      "code": "7403401",
-      "description": "SERVOELECTRA - 210L BRL",
       "qty": 18,
       "transitQty": 0,
       "uom": "BRL",
@@ -14836,6 +14962,33 @@
       "code": "7403401",
       "description": "SERVOELECTRA - 210L BRL",
       "qty": 6,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Budge Budge",
+      "plantCode": "2138"
+    },
+    {
+      "code": "7403401",
+      "description": "SERVOELECTRA - 210L BRL",
+      "qty": 86,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Budge Budge",
+      "plantCode": "2138"
+    },
+    {
+      "code": "7403401",
+      "description": "SERVOELECTRA - 210L BRL",
+      "qty": 104,
+      "transitQty": 0,
+      "uom": "BRL",
+      "plant": "LBP - Budge Budge",
+      "plantCode": "2138"
+    },
+    {
+      "code": "7403401",
+      "description": "SERVOELECTRA - 210L BRL",
+      "qty": 270,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Budge Budge",
@@ -14862,7 +15015,7 @@
     {
       "code": "7403401",
       "description": "SERVOELECTRA - 210L BRL",
-      "qty": 11,
+      "qty": 1,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -15024,6 +15177,15 @@
     {
       "code": "7420401",
       "description": "HY SERVO PETROL EO SN PLUS-210 L",
+      "qty": 0,
+      "transitQty": 4,
+      "uom": "BRL",
+      "plant": "CFA-RANINAGAR (LUBE)",
+      "plantCode": "5608"
+    },
+    {
+      "code": "7420401",
+      "description": "HY SERVO PETROL EO SN PLUS-210 L",
       "qty": 4,
       "transitQty": 0,
       "uom": "BRL",
@@ -15043,7 +15205,16 @@
       "code": "7420401",
       "description": "HY SERVO PETROL EO SN PLUS-210 L",
       "qty": 0,
-      "transitQty": 34,
+      "transitQty": 6,
+      "uom": "BRL",
+      "plant": "CFA CIP Kolkata",
+      "plantCode": "5770"
+    },
+    {
+      "code": "7420401",
+      "description": "HY SERVO PETROL EO SN PLUS-210 L",
+      "qty": 6,
+      "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -15186,8 +15357,8 @@
     {
       "code": "7427213",
       "description": "ECSTAR PETROL 0W-20-4 X 3.5 L",
-      "qty": 0,
-      "transitQty": 150,
+      "qty": 314,
+      "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
@@ -15195,7 +15366,7 @@
     {
       "code": "7427213",
       "description": "ECSTAR PETROL 0W-20-4 X 3.5 L",
-      "qty": 625,
+      "qty": 150,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -15267,7 +15438,7 @@
     {
       "code": "7427401",
       "description": "ECSTAR PETROL 0W-20-210 L",
-      "qty": 9,
+      "qty": 7,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -15290,15 +15461,6 @@
       "uom": "CAR",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
-    },
-    {
-      "code": "7428213",
-      "description": "ECSTAR DIESEL 5W-30-4 X 3.5 L",
-      "qty": 5,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "CFA-RAJBANDH",
-      "plantCode": "5611"
     },
     {
       "code": "7428213",
@@ -15330,7 +15492,7 @@
     {
       "code": "7428401",
       "description": "ECSTAR DIESEL 5W-30-210 L",
-      "qty": 4,
+      "qty": 3,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
@@ -16453,24 +16615,6 @@
       "plantCode": "5610"
     },
     {
-      "code": "7511184",
-      "description": "SERVO GEAR SUPER 80W-90 - 20 X 1 L HDPE",
-      "qty": 32,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
-      "code": "7511184",
-      "description": "SERVO GEAR SUPER 80W-90 - 20 X 1 L HDPE",
-      "qty": 12,
-      "transitQty": 0,
-      "uom": "CAR",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
-    },
-    {
       "code": "7511195",
       "description": "SERVO GEAR SUPER 80W-90-4 X 2.5 L",
       "qty": 149,
@@ -16599,7 +16743,7 @@
     {
       "code": "7511240",
       "description": "SERVO GEAR SUPER 80W-90-4 X 5 L PROMO",
-      "qty": 482,
+      "qty": 452,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -17085,7 +17229,7 @@
     {
       "code": "7515269",
       "description": "SERVO GEAR SUPER 85W-140-20 L PROMO",
-      "qty": 218,
+      "qty": 188,
       "transitQty": 0,
       "uom": "BUC",
       "plant": "CFA CIP Kolkata",
@@ -17135,15 +17279,6 @@
       "uom": "BRL",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
-    },
-    {
-      "code": "7515401",
-      "description": "SERVO GEAR SUPER 85W-140-210L BRL",
-      "qty": 4,
-      "transitQty": 0,
-      "uom": "BRL",
-      "plant": "CFA CIP Kolkata",
-      "plantCode": "5770"
     },
     {
       "code": "7515401",
@@ -17238,7 +17373,7 @@
     {
       "code": "7527401",
       "description": "SERVO SUPER 20W-40 - 210 L BRL",
-      "qty": 10,
+      "qty": 7,
       "transitQty": 0,
       "uom": "BRL",
       "plant": "LBP - Kolkata",
@@ -17866,11 +18001,11 @@
       "plantCode": "2138"
     },
     {
-      "code": "7577401",
-      "description": "SERVO PREMIUM CF-4 15W-40 - 210L BRL",
-      "qty": 6,
-      "transitQty": 0,
-      "uom": "BRL",
+      "code": "7584174",
+      "description": "SERVO KOOL PLUS-40X1/2L-HDPE",
+      "qty": 0,
+      "transitQty": 50,
+      "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
     },
@@ -17976,7 +18111,7 @@
     {
       "code": "7600184",
       "description": "MGO 20W-40 - 20 X 1 L",
-      "qty": 303,
+      "qty": 293,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RANINAGAR (LUBE)",
@@ -18021,7 +18156,7 @@
     {
       "code": "7600184",
       "description": "MGO 20W-40 - 20 X 1 L",
-      "qty": 298,
+      "qty": 138,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -18066,7 +18201,7 @@
     {
       "code": "7600203",
       "description": "MGO 20W-40 - 4 X 3 L",
-      "qty": 246,
+      "qty": 196,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-RANINAGAR (LUBE)",
@@ -18390,7 +18525,7 @@
     {
       "code": "7670213",
       "description": "MGDO 15W-40 - 4 X 3.5 L",
-      "qty": 93,
+      "qty": 63,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-MOURIGRAM",
@@ -18516,7 +18651,7 @@
     {
       "code": "7688203",
       "description": "MGO 5W-30-4 X 3 L",
-      "qty": 18,
+      "qty": 3,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA-MOURIGRAM",
@@ -18575,6 +18710,15 @@
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
       "plantCode": "5770"
+    },
+    {
+      "code": "7688213",
+      "description": "MGO 5W-30-4x3.5L HDPE",
+      "qty": 821,
+      "transitQty": 0,
+      "uom": "CAR",
+      "plant": "LBP - Kolkata",
+      "plantCode": "2136"
     },
     {
       "code": "7688213",
@@ -18741,7 +18885,7 @@
     {
       "code": "7705303",
       "description": "SERVO GREASE MP 3 - 20 X 1/2 KG CTN",
-      "qty": 210,
+      "qty": 40,
       "transitQty": 0,
       "uom": "CAR",
       "plant": "CFA CIP Kolkata",
@@ -19227,7 +19371,7 @@
     {
       "code": "7705451",
       "description": "SERVOGREASE MP 3 - 182 KG DRM",
-      "qty": 22,
+      "qty": 10,
       "transitQty": 0,
       "uom": "DRM",
       "plant": "CFA CIP Kolkata",
@@ -19326,7 +19470,7 @@
     {
       "code": "7722451",
       "description": "SERVOGEM 2-182 KG DRM",
-      "qty": 30,
+      "qty": 8,
       "transitQty": 0,
       "uom": "DRM",
       "plant": "CFA-RAJBANDH",
@@ -19497,8 +19641,8 @@
     {
       "code": "7727451",
       "description": "SERVO GEM RR 3-182 KG DRM",
-      "qty": 0,
-      "transitQty": 65,
+      "qty": 65,
+      "transitQty": 0,
       "uom": "DRM",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
@@ -19551,8 +19695,8 @@
     {
       "code": "7734453",
       "description": "SERVO GREASE REP 1-175 KG",
-      "qty": 0,
-      "transitQty": 20,
+      "qty": 20,
+      "transitQty": 0,
       "uom": "DRM",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
@@ -19632,8 +19776,8 @@
     {
       "code": "7742451",
       "description": "SERVOGEM EP 2-182 KG DRM",
-      "qty": 1,
-      "transitQty": 0,
+      "qty": 0,
+      "transitQty": 64,
       "uom": "DRM",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
@@ -19641,7 +19785,7 @@
     {
       "code": "7742451",
       "description": "SERVOGEM EP 2-182 KG DRM",
-      "qty": 14,
+      "qty": 1,
       "transitQty": 0,
       "uom": "DRM",
       "plant": "CFA-RAJBANDH",
@@ -19848,8 +19992,8 @@
     {
       "code": "7848453",
       "description": "SERVOPLEX PU 1(S)-175 KG DRM",
-      "qty": 10,
-      "transitQty": 0,
+      "qty": 0,
+      "transitQty": 10,
       "uom": "DRM",
       "plant": "CFA-RAJBANDH",
       "plantCode": "5611"
@@ -20134,15 +20278,6 @@
       "plantCode": "5610"
     },
     {
-      "code": "7865451",
-      "description": "SERVOPLEX PU 2(S)-182 KG",
-      "qty": 2,
-      "transitQty": 0,
-      "uom": "DRM",
-      "plant": "CFA-RAJBANDH",
-      "plantCode": "5611"
-    },
-    {
       "code": "7870451",
       "description": "SERVOPLEX LC2(460)-182 KG",
       "qty": 5,
@@ -20249,6 +20384,15 @@
       "uom": "DRM",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
+    },
+    {
+      "code": "7888451",
+      "description": "SERVOGEM EP 2X-182 KG DRM",
+      "qty": 0,
+      "transitQty": 20,
+      "uom": "DRM",
+      "plant": "CFA-RAJBANDH",
+      "plantCode": "5611"
     },
     {
       "code": "7890451",
@@ -20370,8 +20514,8 @@
     {
       "code": "8155453",
       "description": "SERVOPLEX SHC 120-175 KG",
-      "qty": 0,
-      "transitQty": 5,
+      "qty": 5,
+      "transitQty": 0,
       "uom": "DRM",
       "plant": "CFA-MOURIGRAM",
       "plantCode": "5610"
@@ -21811,7 +21955,7 @@
       }
     }
   },
-  "stockCaptureDate": "21-12-2026",
-  "stockUploadTime": "08:44:56 pm",
-  "lastUpdated": "2026-12-20T15:14:56.742Z"
+  "stockCaptureDate": "23-12-2026",
+  "stockUploadTime": "12:59:06 am",
+  "lastUpdated": "2026-12-22T19:29:06.875Z"
 }
